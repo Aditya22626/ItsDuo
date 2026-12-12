@@ -1,0 +1,11 @@
+test_all_course_lessons (test_api.ApiTests.test_all_course_lessons) ... ok
+test_complete_reward_unlock_and_streak (test_api.ApiTests.test_complete_reward_unlock_and_streak) ... ok
+test_revision_replay_and_isolation (test_api.ApiTests.test_revision_replay_and_isolation) ... ok
+test_seed_and_lock (test_api.ApiTests.test_seed_and_lock) ... ok
+test_settings_rank_and_database_reopen (test_api.ApiTests.test_settings_rank_and_database_reopen) ... ok
+test_wrong_answers_fail_refill_and_practice (test_api.ApiTests.test_wrong_answers_fail_refill_and_practice) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.889s
+
+OK
